@@ -1,0 +1,6 @@
+{
+  "name": "COSMIC — The Cosmic Guardians",
+  "description": "Official promotional website for The Cosmic Guardians by COSMIC. Beyond the stars, a new destiny awaits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
