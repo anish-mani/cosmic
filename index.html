@@ -1,31 +1,62 @@
+```html
 <!doctype html>
 <html lang="en" class="dark scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO -->
     <title>COSMIC — The Cosmic Guardians</title>
     <meta
       name="description"
-      content="Beyond the stars, a new destiny awaits. Explore the official promotional showcase for The Cosmic Guardians by COSMIC."
+      content="Across the infinite reaches of the universe, ancient forces awaken. Discover distant worlds and uncharted cosmic frontiers."
     />
+    <meta name="theme-color" content="#050711" />
+
+    <!-- Open Graph / WhatsApp / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="COSMIC" />
     <meta property="og:title" content="COSMIC — The Cosmic Guardians" />
     <meta
       property="og:description"
       content="Across the infinite reaches of the universe, ancient forces awaken. Discover distant worlds and uncharted cosmic frontiers."
     />
-    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://cosmic-opal-seven.vercel.app/"
+    />
+    <meta
+      property="og:image"
+      content="https://cosmic-opal-seven.vercel.app/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
+    <meta
+      property="og:image:alt"
+      content="COSMIC — The Cosmic Guardians cinematic space exploration artwork"
+    />
+
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="COSMIC — The Cosmic Guardians" />
     <meta
       name="twitter:description"
-      content="Beyond the stars, a new destiny awaits. Official showcase for The Cosmic Guardians."
+      content="Across the infinite reaches of the universe, ancient forces awaken. Discover distant worlds and uncharted cosmic frontiers."
     />
-    <meta name="theme-color" content="#050711" />
+    <meta
+      name="twitter:image"
+      content="https://cosmic-opal-seven.vercel.app/og-image.png"
+    />
+
+    <!-- Favicon -->
     <link
       rel="icon"
       type="image/svg+xml"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050711'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%2300D9FF' stroke-width='2.5' opacity='0.85'/%3E%3Cellipse cx='32' cy='32' rx='26' ry='9' fill='none' stroke='%23176BFF' stroke-width='2' transform='rotate(-22 32 32)'/%3E%3Cpolygon points='32,20 35.5,28.5 44,32 35.5,35.5 32,44 28.5,35.5 20,32 28.5,28.5' fill='%23F5F7FF'/%3E%3C/svg%3E"
     />
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -33,9 +64,10 @@
       rel="stylesheet"
     />
   </head>
+
   <body class="bg-space-black text-star-white antialiased selection:bg-cosmic-blue/40 selection:text-star-white">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-
+```
